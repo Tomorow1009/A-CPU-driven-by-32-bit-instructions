@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_CPU_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_CPU" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="24459284000000fs"></ZoomStartTime>
+      <ZoomEndTime time="24459435200001fs"></ZoomEndTime>
+      <Cursor1Time time="24459410000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="157"></NameColumnWidth>
+      <ValueColumnWidth column_width="90"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="27" />
+   <wvobject fp_name="/tb_CPU/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/run" type="logic">
+      <obj_property name="ElementShortName">run</obj_property>
+      <obj_property name="ObjectShortName">run</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_pc_uart_reg/uut_uart/RxD_data_ready" type="logic">
+      <obj_property name="ElementShortName">RxD_data_ready</obj_property>
+      <obj_property name="ObjectShortName">RxD_data_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_pc_uart_reg/uut_uart/GPout" type="array">
+      <obj_property name="ElementShortName">GPout[7:0]</obj_property>
+      <obj_property name="ObjectShortName">GPout[7:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/data" type="array">
+      <obj_property name="ElementShortName">data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_pc_uart_reg/TxD_start" type="logic">
+      <obj_property name="ElementShortName">TxD_start</obj_property>
+      <obj_property name="ObjectShortName">TxD_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_pc_uart_reg/GPin" type="array">
+      <obj_property name="ElementShortName">GPin[7:0]</obj_property>
+      <obj_property name="ObjectShortName">GPin[7:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/instruction" type="array">
+      <obj_property name="ElementShortName">instruction[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instruction[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/address" type="array">
+      <obj_property name="ElementShortName">address[7:0]</obj_property>
+      <obj_property name="ObjectShortName">address[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/IP" type="array">
+      <obj_property name="ElementShortName">IP[7:0]</obj_property>
+      <obj_property name="ObjectShortName">IP[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/go" type="logic">
+      <obj_property name="ElementShortName">go</obj_property>
+      <obj_property name="ObjectShortName">go</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/cnum" type="array">
+      <obj_property name="ElementShortName">cnum[7:0]</obj_property>
+      <obj_property name="ObjectShortName">cnum[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/cloc" type="array">
+      <obj_property name="ElementShortName">cloc[7:0]</obj_property>
+      <obj_property name="ObjectShortName">cloc[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/cmd_grp" type="array">
+      <obj_property name="ElementShortName">cmd_grp[2:0]</obj_property>
+      <obj_property name="ObjectShortName">cmd_grp[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/uut_conv/din" type="array">
+      <obj_property name="ElementShortName">din[7:0]</obj_property>
+      <obj_property name="ObjectShortName">din[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/uut_conv/buf_idx" type="array">
+      <obj_property name="ElementShortName">buf_idx[3:0]</obj_property>
+      <obj_property name="ObjectShortName">buf_idx[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/uut_conv/kern_wr" type="logic">
+      <obj_property name="ElementShortName">kern_wr</obj_property>
+      <obj_property name="ObjectShortName">kern_wr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/uut_conv/data_wr" type="logic">
+      <obj_property name="ElementShortName">data_wr</obj_property>
+      <obj_property name="ObjectShortName">data_wr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/uut_conv/oflow" type="logic">
+      <obj_property name="ElementShortName">oflow</obj_property>
+      <obj_property name="ObjectShortName">oflow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/valid_in" type="logic">
+      <obj_property name="ElementShortName">valid_in</obj_property>
+      <obj_property name="ObjectShortName">valid_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/valid_out" type="logic">
+      <obj_property name="ElementShortName">valid_out</obj_property>
+      <obj_property name="ObjectShortName">valid_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/uut_trig/sin_out" type="array">
+      <obj_property name="ElementShortName">sin_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">sin_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/uut_trig/cos_out" type="array">
+      <obj_property name="ElementShortName">cos_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">cos_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/uut_trig/x_reg" type="array">
+      <obj_property name="ElementShortName">x_reg[15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_reg[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/uut_trig/y_reg" type="array">
+      <obj_property name="ElementShortName">y_reg[15:0]</obj_property>
+      <obj_property name="ObjectShortName">y_reg[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_CPU/CPU_top_inst/uut_alu/uut_trig/z_reg" type="array">
+      <obj_property name="ElementShortName">z_reg[15:0]</obj_property>
+      <obj_property name="ObjectShortName">z_reg[15:0]</obj_property>
+   </wvobject>
+</wave_config>
